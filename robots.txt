@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tonatihuai2026.github.io/weekly-meal-planner-shopping-list/sitemap.xml
